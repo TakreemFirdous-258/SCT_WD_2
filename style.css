@@ -1,0 +1,121 @@
+body {
+  background-image: url('calcbg.jpg');  
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  min-height: 100vh;
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.calculator-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  flex-direction: column;
+  padding: 20px;
+}
+
+.calculator-heading {
+  font-size: 2.5rem;
+  color: #ebf1f0;
+  margin-bottom: 20px;
+  text-align: center;
+  font-weight: bold;
+  letter-spacing: 1px;
+  text-shadow: 1px 1px 5px #00aebb99;
+}
+
+.calculator {
+  background: #0edcf7;
+  border-radius: 20px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.15);
+  padding: 32px 32px 24px 32px;
+  width: 350px;
+  max-width: 95vw;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.display {
+  width: 100%;
+  font-size: 2rem;
+  padding: 12px 8px;
+  margin-bottom: 20px;
+  border: none;
+  border-radius: 8px;
+  text-align: right;
+  background: #f7fcff;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  width: 100%;
+}
+
+button {
+  font-size: 1.5rem;
+  padding: 16px 0;
+  background: #e7f6fb;
+  border: none;
+  color: #222;
+  border-radius: 7px;
+  cursor: pointer;
+  transition: background 0.18s, color 0.18s;
+  box-shadow: 0 2px 7px rgba(0, 0, 0, 0.07);
+}
+
+button:hover,
+button:focus {
+  background: #00c7eb;
+  color: #fff;
+}
+
+.operator {
+  background: #b2ebf2;
+  color: #00c7eb;
+}
+
+.operator:hover {
+  background: #00c7eb;
+  color: #fff;
+}
+
+.function {
+  background: #ffe57f;
+  color: #c49000;
+}
+
+.function:hover {
+  background: #ffd600;
+  color: #fff;
+}
+
+.equals {
+  background: #00c7eb;
+  color: #fff;
+  grid-row: span 2;
+}
+
+.equals:hover {
+  background: #008ba3;
+  color: #fff;
+}
+
+.zero {
+  grid-column: span 2;
+}
+
+.error {
+  margin-top: 16px;
+  color: #ef5350;
+  min-height: 1.4em;
+  font-size: 1.1em;
+  text-align: center;
+}

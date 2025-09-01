@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>JS Calculator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="calculator-container">
+    <h1 class="calculator-heading">Calculator</h1>
+    <div class="calculator" role="application" aria-label="Calculator">
+      <input
+        type="text"
+        class="display"
+        id="display"
+        aria-live="polite"
+        aria-atomic="true"
+        readonly
+      />
+      <div class="buttons">
+        <button data-key="C" class="function" aria-label="Clear">C</button>
+        <button data-key="Backspace" class="function" aria-label="Backspace">⌫</button>
+        <button data-key="/" class="operator" aria-label="Divide">÷</button>
+        <button data-key="*" class="operator" aria-label="Multiply">×</button>
+        <button data-key="7">7</button>
+        <button data-key="8">8</button>
+        <button data-key="9">9</button>
+        <button data-key="-" class="operator" aria-label="Subtract">−</button>
+        <button data-key="4">4</button>
+        <button data-key="5">5</button>
+        <button data-key="6">6</button>
+        <button data-key="+" class="operator" aria-label="Add">+</button>
+        <button data-key="1">1</button>
+        <button data-key="2">2</button>
+        <button data-key="3">3</button>
+        <button data-key="=" class="equals" aria-label="Equals">=</button>
+        <button data-key="0" class="zero">0</button>
+        <button data-key=".">.</button>
+      </div>
+      <div id="error" class="error" aria-live="assertive"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
